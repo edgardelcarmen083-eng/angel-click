@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANGEL CLICK</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#0b0b16;
+ color:white;
+ font-family:Arial,sans-serif;
+ padding:20px;
+}
+header{text-align:center;padding:25px 0}
+h1{color:#a78bfa;font-size:34px}
+.card{
+ background:#17172a;
+ border:1px solid #393052;
+ border-radius:16px;
+ padding:20px;
+ margin:18px auto;
+ max-width:550px;
+}
+input,select{
+ width:100%;
+ padding:15px;
+ margin:10px 0;
+ border-radius:9px;
+ border:1px solid #555;
+ background:#0c0c19;
+ color:white;
+}
+button{
+ width:100%;
+ padding:15px;
+ border:0;
+ border-radius:9px;
+ background:#8255e9;
+ color:white;
+ font-weight:bold;
+ font-size:16px;
+}
+p{color:#c4c4d8;line-height:1.5}
+footer{text-align:center;color:#888;margin-top:35px}
+</style>
+</head>
+<body>
+<header>
+<h1>👼 ANGEL CLICK</h1>
+<p>Tu creador automático de clips con IA</p>
+</header>
+
+<div class="card">
+<h2>🎬 Crear clips</h2>
+<p>Pega el enlace de tu directo o video de YouTube.</p>
+
+<input id="youtube" type="url"
+placeholder="Pega aquí el enlace de YouTube">
+
+<select id="cantidad">
+<option value="5">5 clips</option>
+<option value="10" selected>10 clips</option>
+<option value="20">20 clips</option>
+</select>
+
+<select id="formato">
+<option value="9:16">Vertical 9:16 - TikTok</option>
+<option value="16:9">Horizontal 16:9</option>
+</select>
+
+<button onclick="crear()">GENERAR CLIPS</button>
+<p id="mensaje"></p>
+</div>
+
+<div class="card">
+<h2>📂 Mis clips</h2>
+<p>Aquí aparecerán tus clips cuando conectemos el sistema de procesamiento.</p>
+</div>
+
+<footer>ANGEL CLICK © 2026</footer>
+
+<script>
+function crear(){
+ const url=document.getElementById('youtube').value.trim();
+ if(!url){
+  document.getElementById('mensaje').textContent=
+  'Pega primero un enlace de YouTube.';
+  return;
+ }
+ document.getElementById('mensaje').textContent=
+ 'Interfaz preparada. Falta conectar el motor de procesamiento.';
+}
+</script>
+</body>
+</html>
